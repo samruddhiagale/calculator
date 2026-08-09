@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function getDiscount1() {
+            if(totalBill>1000){
+                let Discount=totalBill*0.10
+                result.innerHTML="Total Bill :"+totalBill+
+                "<br> Discount 10% :"+discount+
+                "<br>final Bill :"+(totalBill-discount)+
+                "<br><button>proceed To pay</button>"
+            }else {
+                 alert("add item worth "+(1000-totalBill)+" to your cart")
+            }
+        }
+
+    </script>
+</body>
+</html>
